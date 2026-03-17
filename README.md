@@ -23,11 +23,6 @@ I'm a passionate Full Stack Developer and Computer Science student at **GLA Univ
 | **UrbanSaarthi** | A comprehensive platform for booking rooms, hostels, and rental properties. | MERN Stack |
 | **CareStay** | A mediator platform connecting house owners with verified caretakers for long/short term stays. | Node.js, EJS, MongoDB |
 
-### 📊 GitHub Pulse
-<p align="left">
-<img src="https://github-readme-stats.vercel.app/api?username=khushi-prajapati30&show_icons=true&theme=dracula" alt="Khushi's Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=khushi-prajapati30&layout=compact&theme=dracula" alt="Top Langs" />
-</p>
 
 ---
 
